@@ -2,43 +2,67 @@
   "schema_version": 1,
   "project": "ERNESTO",
   "version": "0.9.7-dev",
-  "status": "owner_approved_public_source_candidate",
+  "status": "local_validation_passed_pending_hosted_ci",
   "verification_date": "2027-01-01",
   "python_version": "3.14.11",
-  "publication_approved": true,
+  "publication_approved": false,
   "manifest_excludes_itself": true,
   "verification": {
-    "mac_full_standard_tests": 509,
-    "mac_full_optimized_tests": 509,
-    "linux_public_standard_tests": 472,
-    "linux_public_optimized_tests": 472,
-    "mac_desktop_safari_smoke": "passed specified manual checks",
-    "workspace_check": "passed macOS and Linux offline",
-    "file_integration": "passed macOS and Linux offline",
-    "regression_segments": 50,
-    "regression_misclassifications": 0,
-    "regression_limit": "small historical synthetic development fixture",
-    "stage7_bandit_high": 0,
-    "stage7_bandit_medium": 0,
-    "stage7_bandit_low": 12,
-    "stage7_gitleaks_files": 155,
-    "stage7_gitleaks_findings": 0,
-    "final_candidate_scan": "run on exact candidate, including manifest; result kept outside manifest",
-    "hosted_ci": {
-      "initial_commit": "fd8cf14",
-      "offline_tests": "passed",
-      "quality": "passed",
-      "secret_scan": "passed",
-      "date": "2027-01-01",
-      "documentation_followup": "requires fresh run"
+    "mac_public_standard_tests": 487,
+    "mac_public_optimized_tests": 487,
+    "local_access_regression_tests": 15,
+    "workspace_check": "passed macOS offline",
+    "file_integration": "passed macOS offline, six formats",
+    "desktop_safari_local_workspace": "passed specified manual checks",
+    "ruff": "passed configured checks",
+    "bandit_python_files": 98,
+    "bandit_low": 12,
+    "bandit_medium": 0,
+    "bandit_high": 0,
+    "bandit_errors": 0,
+    "pip_audit_locked_packages": 56,
+    "pip_audit_known_vulnerabilities": 0,
+    "pip_check": "passed",
+    "pre_manifest_secret_scan": {
+      "files": 158,
+      "findings": 0
     },
+    "final_candidate_scan": "external verification required",
+    "hosted_ci": "pending fresh run for local access update",
     "independent_penetration_test": "not performed",
-    "pre_approval_candidate_scan": {
-      "files": 156,
-      "gitleaks_findings": 0,
-      "bandit_low": 12,
-      "bandit_medium": 0,
-      "bandit_high": 0
+    "historical_verification": {
+      "mac_full_standard_tests": 509,
+      "mac_full_optimized_tests": 509,
+      "linux_public_standard_tests": 472,
+      "linux_public_optimized_tests": 472,
+      "mac_desktop_safari_smoke": "passed specified manual checks",
+      "workspace_check": "passed macOS and Linux offline",
+      "file_integration": "passed macOS and Linux offline",
+      "regression_segments": 50,
+      "regression_misclassifications": 0,
+      "regression_limit": "small historical synthetic development fixture",
+      "stage7_bandit_high": 0,
+      "stage7_bandit_medium": 0,
+      "stage7_bandit_low": 12,
+      "stage7_gitleaks_files": 155,
+      "stage7_gitleaks_findings": 0,
+      "final_candidate_scan": "run on exact candidate, including manifest; result kept outside manifest",
+      "hosted_ci": {
+        "initial_commit": "fd8cf14",
+        "offline_tests": "passed",
+        "quality": "passed",
+        "secret_scan": "passed",
+        "date": "2027-01-01",
+        "documentation_followup": "requires fresh run"
+      },
+      "independent_penetration_test": "not performed",
+      "pre_approval_candidate_scan": {
+        "files": 156,
+        "gitleaks_findings": 0,
+        "bandit_low": 12,
+        "bandit_medium": 0,
+        "bandit_high": 0
+      }
     }
   },
   "files": [
@@ -74,13 +98,13 @@
     },
     {
       "path": "PROJECT_STATUS.md",
-      "size_bytes": 2112,
-      "sha256": "d00037b75981df90ded29e71c5c30791e27887c54a9d4b92f7b8faacfe36c0bd"
+      "size_bytes": 2388,
+      "sha256": "e22a534cf9fc9af7f099b0324fc71087a8fa2d959e82563aa0fff3ee3791f22c"
     },
     {
       "path": "README.md",
-      "size_bytes": 7431,
-      "sha256": "54d20bf708241281e6716b01c421500a257a8e753680629237b1fe3554e9de5f"
+      "size_bytes": 7754,
+      "sha256": "fe54d50ca12cebb1f8546072c36b812a0ef25e58a29a382923ffbfa430c47e79"
     },
     {
       "path": "README_v05.md",
@@ -89,13 +113,13 @@
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "size_bytes": 2156,
-      "sha256": "a82e599123f0a7833834da8047a2fc679a14ae4776ca7e5d1fde7769039749b1"
+      "size_bytes": 2153,
+      "sha256": "b3796ec01f4ea6329ccc991cf28f58daaef6fbbaab1f85174e4ceb1f6f0c4668"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "size_bytes": 1900,
-      "sha256": "c9de0d2048b82086a1db39f710482e72542ff3e97bd5ea4bf87d8322912ed007"
+      "size_bytes": 2230,
+      "sha256": "2da0970a04ca9c091ade9ef08744e5a286f1f2d9af39fc229d7721713f28ece2"
     },
     {
       "path": "ROADMAP.md",
@@ -104,8 +128,8 @@
     },
     {
       "path": "SECURITY.md",
-      "size_bytes": 3724,
-      "sha256": "f84c5eafb6f0bb3e52b723c8e01ac44f0e5a3166d75b7c762cf166699faeaf5a"
+      "size_bytes": 4478,
+      "sha256": "d62a4c4dad116f3901913ec7951e8a9790983775c6c5912a5fe4474a088715b3"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -149,8 +173,8 @@
     },
     {
       "path": "docs/API.md",
-      "size_bytes": 2515,
-      "sha256": "9b10876fb0924df6811b963daf961075d357acf26cae1da3d6d263bc770109bc"
+      "size_bytes": 2836,
+      "sha256": "d124e8cf03b5e7226ae87a9ce806567c86868bd5717e20d782eacbb1ba8fb2b3"
     },
     {
       "path": "docs/ARCHITECTURE_DECISIONS.md",
@@ -204,8 +228,8 @@
     },
     {
       "path": "docs/WORKSPACE_UI.md",
-      "size_bytes": 2388,
-      "sha256": "e228d42f957a9c56a06bdf399c171f6bd901e624e76a55eb04449f922f5c26e1"
+      "size_bytes": 2426,
+      "sha256": "dcdda36af5bd0cdb879b4994a05a0f567885132188b9c3e454a05d038252240b"
     },
     {
       "path": "docs/archive/ARCHITECTURE_V05.md",
@@ -444,8 +468,8 @@
     },
     {
       "path": "ernesto_workspace.py",
-      "size_bytes": 9767,
-      "sha256": "d88c5c0adec9232c88000e66e285ffdd203bfdf47897d8e16c8318325a4120d3"
+      "size_bytes": 11952,
+      "sha256": "741100139ba3d00d3a2b5b430bd9cefa0fbc93f7854cb8cfb10cc984c8b2f834"
     },
     {
       "path": "ernesto_xliff12.py",
@@ -773,6 +797,11 @@
       "sha256": "7fc2b188289ec063f6469c5d165be912da92d908689ebce5cfdad213c5c0f272"
     },
     {
+      "path": "test_workspace_local_access.py",
+      "size_bytes": 4653,
+      "sha256": "41deb87e86f8bc14d0c409f3749bfd25f3a822c273c81d499d8bd7a8fbdc0894"
+    },
+    {
       "path": "test_workspace_v11.py",
       "size_bytes": 3146,
       "sha256": "768d86257c320b4e6ebc649058060e4dd2c75816df086c59a154b0a5af28ea21"
@@ -804,8 +833,8 @@
     },
     {
       "path": "workspace_ui/app.js",
-      "size_bytes": 17312,
-      "sha256": "fd1ae222704f4758487ccd4f80d430090ae6ede3089a7cb3ac7799550c785ac5"
+      "size_bytes": 17665,
+      "sha256": "318206b9ce19be8503df2c3b91bc610e395b5515b2b5b6af683af275d16f5f88"
     },
     {
       "path": "workspace_ui/ernesto-mark.png",
@@ -814,8 +843,8 @@
     },
     {
       "path": "workspace_ui/index.html",
-      "size_bytes": 8639,
-      "sha256": "7499a219e5680fae874273acbacd6d9d6e1962649854217d32ab28b81a826be2"
+      "size_bytes": 8695,
+      "sha256": "1b74a24e6b894a4d82fe044d55d118665e0ab12401cac07feba62490e0531f08"
     },
     {
       "path": "workspace_ui/style.css",

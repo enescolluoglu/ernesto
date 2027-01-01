@@ -41,3 +41,11 @@ File analysis fields: `format` (csv, xliff12, xliff20, tmx, json, po), `file`, o
 Decision payload: `finding_id`, `expected_revision`, `reviewer`, `decision` (confirmed/rejected/deferred), `severity` (minor/major/critical only for confirmed, else null), `reason`. Reload on HTTP 409, then reconfirm. Common errors: 401 invalid/missing credential, 413 size limit, 422 invalid input, 429 rate limit. A missing or unsupported target is an explicit status, not proof of quality.
 
 Full request contracts live in the current OpenAPI schema and Python models. This local HTTP API is not intended for public deployment.
+
+## Optional API integration
+
+Set ERNESTO_API_KEY before launching the workspace if
+programmatic authenticated access is required. The default
+browser workflow does not require the user to enter a key.
+The internal /workspace/local/ routes are browser-workspace
+implementation details, not a public integration contract.

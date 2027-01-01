@@ -15,7 +15,7 @@ Status: **Owner-approved public source candidate; final visibility and tagged re
 - [ ] Verify the exact file manifest and run secret detection and the public suite on this clean candidate. Repeat verification after edits.
 - [ ] Enable GitHub private vulnerability reporting immediately when the repository becomes public (the feature is for public repositories).
 - [x] Initial private GitHub push and hosted CI passed (commit `fd8cf14`). Owner approved public visibility on 1 January 2027.
-- [ ] Verify the documentation-only follow-up CI, then change visibility and create the v0.9.7-dev pre-release.
+- [ ] Verify the final local-access update CI, then change visibility and create the v0.9.7-dev pre-release.
 - [ ] Check the actual Git index against the reviewed inventory before commit/push. Do not use the private working directory for publication.
 
 ## Known limits

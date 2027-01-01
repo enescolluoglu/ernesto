@@ -21,3 +21,11 @@ Updated README, architecture, methodology, limitations, reference bibliography, 
 - Initial private GitHub push and hosted CI succeeded. Owner approved publication; rerun CI on final documentation and manifest, change visibility and create a pre-release.
 - Create demo and portfolio materials; distinguish AI-assisted development and independently understood technical work.
 - Independent linguistic validation, broader natural data, and production hardening remain future development.
+
+## Local workspace follow-up
+
+The API-key-free browser workflow was manually exercised
+on desktop Safari. Direct API authentication is retained.
+The modified candidate requires fresh automated tests,
+security scans, manifest verification and hosted CI before
+public release.

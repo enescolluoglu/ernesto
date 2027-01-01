@@ -110,3 +110,20 @@ or sensitive exploit details in public issue reports.
 
 Use the repository's [private security advisory form](https://github.com/enescolluoglu/ernesto/security/advisories/new) once private vulnerability reporting is enabled. Do not disclose sensitive details in public issues. Enable the private reporting feature immediately after the repository becomes public.
 
+## Local browser access
+
+The workspace launcher generates an ephemeral API credential
+when none is supplied. The restricted browser routes require
+a loopback client, approved Host, same-origin Fetch Metadata,
+a dedicated request header and an explicit route/method allowlist.
+Conflicting API credentials are rejected.
+
+The internal gateway still enforces authentication, request
+size limits and rate limits. The generated key is not sent
+in static browser assets.
+
+This is a trusted-local-computer access model, not user
+authentication or isolation between local operating-system
+processes. Non-browser local clients can construct the required
+headers. Do not expose the service through a reverse proxy,
+public interface or untrusted shared environment.

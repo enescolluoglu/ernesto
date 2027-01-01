@@ -1,5 +1,7 @@
 """Local ERNESTO workspace; API routes retain the v0.9 security gateway."""
 import argparse
+import secrets
+import re
 import json
 import os
 from pathlib import Path
@@ -16,7 +18,8 @@ HOSTS=("127.0.0.1:8000","localhost:8000","127.0.0.1","localhost")
 
 class WorkspaceFront:
     """Public UI shell only. All other paths go through existing gateway."""
-    def __init__(self,secured,assets,allowed_hosts=HOSTS):
+    def __init__(self,secured,assets,allowed_hosts=HOSTS,local_key=None):
+        self.local_key=local_key
         self.secured=secured
         self.allowed_hosts=set(allowed_hosts)
         self.assets={}
@@ -32,6 +35,59 @@ class WorkspaceFront:
         origins=[v.decode("ascii",errors="replace") for k,v in scope["headers"] if k.lower()==b"origin"]
         if origins and (len(origins)!=1 or origins[0]!="http://"+hosts[0]):
             return await JSONResponse({"detail":"Same-origin requests only"},status_code=403,headers=HEADERS)(scope,receive,send)
+        if scope["path"].startswith("/workspace/local/"):
+            headers=scope["headers"]
+            def values(name):
+                return [v for k,v in headers if k.lower()==name]
+
+            client=scope.get("client")
+            if (
+                not self.local_key
+                or not client
+                or client[0] not in ("127.0.0.1","::1")
+                or values(b"sec-fetch-site") != [b"same-origin"]
+                or values(b"x-ernesto-local") != [b"1"]
+                or values(b"x-api-key")
+            ):
+                return await JSONResponse(
+                    {"detail":"Local workspace access denied"},
+                    status_code=403,headers=HEADERS
+                )(scope,receive,send)
+
+            path=scope["path"].removeprefix("/workspace/local")
+            method=scope["method"]
+            allowed={
+                "/v1/capabilities":"GET",
+                "/v1/workspace/research":"GET",
+                "/v1/analyze":"POST",
+                "/v1/repair":"POST",
+                "/v1/files/analyze":"POST",
+                "/v1/reviews":"POST",
+            }
+            review_match=(
+                method=="GET" and re.fullmatch(
+                    r"/v1/reviews/[0-9a-fA-F-]{36}",path
+                )
+            ) or (
+                method=="POST" and re.fullmatch(
+                    r"/v1/reviews/[0-9a-fA-F-]{36}/decisions",path
+                )
+            )
+            if allowed.get(path)!=method and not review_match:
+                return await JSONResponse(
+                    {"detail":"Unsupported workspace route"},
+                    status_code=404,headers=HEADERS
+                )(scope,receive,send)
+
+            local_scope=dict(scope)
+            local_scope["path"]=path
+            local_scope["raw_path"]=path.encode("ascii")
+            local_scope["headers"]=[
+                (k,v) for k,v in headers
+                if k.lower()!=b"x-ernesto-local"
+            ]+[(b"x-api-key",self.local_key.encode("ascii"))]
+            return await self.secured(local_scope,receive,send)
+
         if scope["path"] in self.assets:
             if scope["method"] not in ("GET","HEAD"):
                 return await Response(status_code=405,headers={**HEADERS,"Allow":"GET, HEAD"})(scope,receive,send)
@@ -145,7 +201,7 @@ def read_aggregate(root):
         rows = read_public_aggregate(root)
     return {"results":rows,"independent_synthetic_validation":False,"prototype":True}
 
-def build_workspace(key, **kwargs):
+def build_workspace(key, *, local_mode=False, **kwargs):
     from ernesto_api import app
     from ernesto_v09_server import build
     if not getattr(app.state,"workspace_installed",False):
@@ -155,7 +211,7 @@ def build_workspace(key, **kwargs):
         app.state.workspace_installed=True
     app.openapi_schema=None
     secured=build(key,**kwargs)
-    return WorkspaceFront(secured,ROOT/"workspace_ui")
+    return WorkspaceFront(secured,ROOT/"workspace_ui",local_key=key if local_mode else None)
 
 def check():
     import secrets
@@ -201,9 +257,8 @@ def main():
     os.chdir(ROOT)
     os.environ["HF_HUB_OFFLINE"]="1"
     if args.action=="check":check();return
-    key=os.environ.get("ERNESTO_API_KEY")
-    if not key:p.error("Set ERNESTO_API_KEY from a fresh random token")
+    key=os.environ.get("ERNESTO_API_KEY") or secrets.token_hex(32)
     import uvicorn
-    uvicorn.run(build_workspace(key),host="127.0.0.1",port=8000,workers=1,proxy_headers=False,access_log=False)
+    uvicorn.run(build_workspace(key,local_mode=True),host="127.0.0.1",port=8000,workers=1,proxy_headers=False,access_log=False)
 
 if __name__=="__main__":main()

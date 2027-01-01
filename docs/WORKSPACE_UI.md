@@ -1,6 +1,16 @@
 # ERNESTO workspace
 
-A browser interface for the existing secure local API at 127.0.0.1:8000. See the [README](../README.md) for installation and key generation. Start with `python ernesto_workspace.py serve`, open the local URL, paste the fresh API key and connect. The key is retained only in browser-tab memory; disconnect or reload to clear it. The domain shown in the header is the configured backend domain (software by default).
+A browser interface for the local API at 127.0.0.1:8000.
+See the [README](../README.md) for installation.
+
+Start with python ernesto_workspace.py serve and open
+the local URL. The browser connects automatically without
+requiring an API key. Optional manual authenticated API
+connection remains available. Manual credentials are retained
+only in browser-tab memory.
+
+The domain shown in the header is the configured backend
+domain (software by default).
 
 ## Workflow
 

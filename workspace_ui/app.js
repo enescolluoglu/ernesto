@@ -9,7 +9,9 @@ function connection(connected,msg){if(!connected)$("domain-label").hidden=true;c
 function readable(value){return String(value??"Unknown").replaceAll("_"," ");}
 async function api(path,{method="GET",body}={}){
   if(!state.key)throw new Error("Connect to the local API first.");
-  const headers={"X-API-Key":state.key};
+  const local=state.key==="local";
+  const headers=local?{"X-Ernesto-Local":"1"}:{"X-API-Key":state.key};
+  if(local)path="/workspace/local"+path;
   let payload=body;
   if(body!==undefined && !(body instanceof FormData)){headers["Content-Type"]="application/json";payload=JSON.stringify(body);}
   const response=await fetch(path,{method,headers,body:payload,cache:"no-store",credentials:"same-origin"});
@@ -58,7 +60,21 @@ $("disconnect").addEventListener("click",()=>{
   $("research-data").append(el("p","Connect to see the aggregate research checkpoint.","subtle"));
   connection(false,"Not connected");notice("Disconnected. The API key and current view data were cleared.");
 });
-fetch("/health",{cache:"no-store"}).then(r=>{if(r.ok&&!state.key)connection(false,"Local API ready");}).catch(()=>{if(!state.key)connection(false,"Local API unavailable");});
+async function connectLocal(){
+  state.key="local";
+  try{
+    const caps=await api("/v1/capabilities");
+    $("domain-label").textContent="Domain: "+readable(caps.domain);
+    $("domain-label").hidden=!caps.domain;
+    connection(true,"Local workspace ready");
+    notice("");
+  }catch(err){
+    state.key=null;
+    connection(false,"Local connection unavailable");
+    notice(err.message,"error");
+  }
+}
+connectLocal();
 $("lang").addEventListener("change",()=>$("langtag").textContent=$("lang").value.toUpperCase());
 $("sample").addEventListener("click",()=>{
   $("lang").value="tr";$("langtag").textContent="TR";

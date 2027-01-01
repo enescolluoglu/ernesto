@@ -23,3 +23,11 @@ ERNESTO is an explainable multilingual localization quality assurance prototype.
 A 50-segment synthetic development regression had no misclassifications, but it does not establish generalized accuracy. Archived external WMT2020 EN–DE evaluation F1 was 24.06%; synthetic labels are provisional. The engine is a local research prototype, not a production-certified service. Independent linguistic validation, mobile/Chromium browser verification and independent penetration testing remain open.
 
 See README.md for setup, docs/EVALUATION.md for methodology and SECURITY.md for disclosure guidance.
+
+## Local workspace usability update
+
+The browser workspace now connects automatically without
+manual API credential entry. Direct authenticated API
+integration remains supported. Desktop Safari checks covered
+segment QA, CSV analysis, human review decisions, research
+metrics, JSON export and a supported German repair proposal.

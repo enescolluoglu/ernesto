@@ -51,16 +51,32 @@ HF_HUB_OFFLINE=0 python -c 'from huggingface_hub import snapshot_download; from 
 python -m pip check
 ```
 
-Start the secure local workspace:
+Start the local workspace:
 
 ```bash
-export ERNESTO_API_KEY="$(python -c 'import secrets; print(secrets.token_hex(32))')"
-# macOS: copy the key without printing it
-printf '%s' "$ERNESTO_API_KEY" | pbcopy
 python ernesto_workspace.py serve
 ```
 
-Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/), paste the key into the connection field and click **Connect**. On Linux use a trusted local clipboard method. Never place the key in an issue, screenshot, repository or chat. Stop with Ctrl+C. The launcher uses one loopback worker and offline model loading.
+Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/).
+The browser connects automatically. No API key entry,
+external inference API or paid subscription is required.
+The pinned semantic model must already be cached.
+
+For optional authenticated REST API integration, generate
+a key before starting the server:
+
+```bash
+export ERNESTO_API_KEY="$(python -c 'import secrets; print(secrets.token_hex(32))')"
+python ernesto_workspace.py serve
+```
+
+Direct protected API requests require the X-API-Key header.
+The browser workspace remains available through its restricted
+same-origin local access mechanism. Never share credentials.
+
+Run only on a trusted local computer. The launcher binds to
+loopback, uses one worker and loads the model offline.
+Stop with Ctrl+C. Remote and multi-user deployment are unsupported.
 
 Load the built-in example and run a quality check, or upload a file from `samples/`. For API usage, see [the API guide](docs/API.md).
 
