@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tmx version="1.4">
+ <header creationtool="ERNESTO" creationtoolversion="0.9.4" segtype="sentence" o-tmf="unknown" adminlang="en" srclang="en" datatype="PlainText"/>
+ <body>
+  <tu tuid="renew1"><tuv xml:lang="en"><seg>Your subscription will not be renewed automatically.</seg></tuv><tuv xml:lang="tr-TR"><seg>Aboneliğiniz otomatik olarak yenilenmeyecektir.</seg></tuv></tu>
+  <tu tuid="renew2"><tuv xml:lang="en"><seg>Your subscription will not be renewed automatically.</seg></tuv><tuv xml:lang="tr-TR"><seg>Aboneliğiniz otomatik olarak yenilenecektir.</seg></tuv></tu>
+  <tu tuid="renew3"><tuv xml:lang="en"><seg>Your subscription will not be renewed automatically.</seg></tuv><tuv xml:lang="tr-TR"><seg>Aboneliğiniz otomatik olarak yenilenmeyecektir.</seg></tuv></tu>
+  <tu tuid="days"><tuv xml:lang="en"><seg>You have 15 days remaining.</seg></tuv><tuv xml:lang="de-DE"><seg>Sie haben noch 30 Tage.</seg></tuv></tu>
+  <tu tuid="account"><tuv xml:lang="en"><seg>Your account has been deleted.</seg></tuv><tuv xml:lang="it"><seg>Il tuo account è stato eliminato.</seg></tuv></tu>
+  <tu tuid="save"><tuv xml:lang="en"><seg>Save changes.</seg></tuv><tuv xml:lang="tr"><seg/></tuv></tu>
+ </body>
+</tmx>

@@ -1,0 +1,6 @@
+{
+  "settings": {"workspace": "Ofis", "password": "Parola"},
+  "billing": {"days": "30 gününüz kaldı.", "renew": "Aboneliğiniz otomatik olarak yenilenmeyecektir."},
+  "welcome": "Hoş geldiniz!",
+  "unexpected": "Ek metin"
+}

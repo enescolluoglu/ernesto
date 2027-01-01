@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "project": "ERNESTO",
+  "total_records": 188,
+  "datasets": [
+    {
+      "path": "pilot.json",
+      "records": 100,
+      "sha256": "d64f88185d44be3a4195e36a823dc6620f1e0214242afc774a0121d978124e54",
+      "provenance": "Development pilot associated with local Qwen3 4B experiments",
+      "limitations": "Original source provenance requires confirmation",
+      "independent_validation": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "path": "benchmark.json",
+      "records": 36,
+      "sha256": "ebeb05328feb9e53990fc14a19a37671ac9a0f5f9d3aff2c021bfdcfae817f79",
+      "provenance": "Project-authored synthetic benchmark",
+      "limitations": "Author-labelled; not independently validated",
+      "independent_validation": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "path": "research/benchmark/datasets/evaluation_v06_50.json",
+      "records": 50,
+      "sha256": "38791bc40f13cf15ae0d6bfa180a28e0ee8c432ede478c8ff2a15da1cbef0b40",
+      "provenance": "Synthetic author-labelled regression dataset",
+      "limitations": "Provisional annotations",
+      "independent_validation": false,
+      "redistribution_review": "pending"
+    },
+    {
+      "path": "research/benchmark/datasets/smoke_v06.json",
+      "records": 2,
+      "sha256": "03ab65585b5fdd5968535ae3e8ae3205f2ab6cfdb9fb25870e56d8637aa80b58",
+      "provenance": "Development smoke-test fixtures",
+      "limitations": "Original provenance requires confirmation",
+      "independent_validation": false,
+      "redistribution_review": "pending"
+    }
+  ],
+  "external_wmt_raw_data_distributed": false,
+  "redistribution_fully_verified": false
+}

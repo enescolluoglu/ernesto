@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en-US" trgLang="tr-TR">
+ <file id="f1" original="billing.txt">
+  <unit id="renewal">
+   <segment id="s1"><source>Your subscription will not be renewed automatically.</source><target>Aboneliğiniz otomatik olarak yenilenmeyecektir.</target></segment>
+   <segment id="s2"><source>Your subscription will not be renewed automatically.</source><target>Aboneliğiniz otomatik olarak yenilenecektir.</target></segment>
+  </unit>
+  <unit id="welcome"><segment><source>Welcome, <ph id="p1" equiv="{username}"/>!</source><target>Hoş geldiniz!</target></segment></unit>
+  <unit id="save"><segment><source>Save changes.</source></segment></unit>
+  <group id="fixed" translate="no"><unit id="brand"><segment><source>ERNESTO</source></segment></unit></group>
+ </file>
+</xliff>

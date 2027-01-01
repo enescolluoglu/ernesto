@@ -1,0 +1,6 @@
+{
+  "settings": {"workspace": "Workspace", "password": "Password"},
+  "billing": {"days": "You have 15 days remaining.", "renew": "Your subscription will not be renewed automatically."},
+  "welcome": "Welcome, {username}!",
+  "save": "Save changes."
+}

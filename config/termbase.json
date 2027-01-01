@@ -1,0 +1,88 @@
+{
+  "name": "ERNESTO Software Termbase",
+  "version": "0.1",
+  "source_language": "en",
+  "terms": [
+    {
+      "id": "TERM-001",
+      "source": "subscription",
+      "domain": "software",
+      "translations": {
+        "tr": {
+          "approved": ["abonelik", "aboneliğiniz"],
+          "forbidden": []
+        },
+        "de": {
+          "approved": ["Abonnement"],
+          "forbidden": []
+        },
+        "fr": {
+          "approved": ["abonnement"],
+          "forbidden": []
+        },
+        "es": {
+          "approved": ["suscripción"],
+          "forbidden": []
+        },
+        "it": {
+          "approved": ["abbonamento"],
+          "forbidden": []
+        }
+      }
+    },
+    {
+      "id": "TERM-002",
+      "source": "trial",
+      "domain": "software",
+      "translations": {
+        "tr": {
+          "approved": ["deneme", "deneme süresi"],
+          "forbidden": ["dava", "duruşma"]
+        },
+        "de": {
+          "approved": ["Testphase", "Testzeitraum"],
+          "forbidden": ["Prozess"]
+        },
+        "fr": {
+          "approved": ["essai"],
+          "forbidden": ["procès"]
+        },
+        "es": {
+          "approved": ["prueba"],
+          "forbidden": ["juicio"]
+        },
+        "it": {
+          "approved": ["prova"],
+          "forbidden": ["processo"]
+        }
+      }
+    },
+    {
+      "id": "TERM-003",
+      "source": "password",
+      "domain": "software",
+      "translations": {
+        "tr": {
+          "approved": ["şifre", "parola"],
+          "forbidden": []
+        },
+        "de": {
+          "approved": ["Passwort", "Kennwort"],
+          "forbidden": []
+        },
+        "fr": {
+          "approved": ["mot de passe"],
+          "forbidden": []
+        },
+        "es": {
+          "approved": ["contraseña"],
+          "forbidden": []
+        },
+        "it": {
+          "approved": ["password"],
+          "forbidden": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ernesto — Localization QA</title>
+<link rel="icon" type="image/png" href="/workspace/ernesto-mark.png">
+<link rel="stylesheet" href="/workspace/style.css">
+<script src="/workspace/app.js" defer></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to workspace</a>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><img src="/workspace/ernesto-mark.png" class="brand-mark" alt="" width="60" height="60"><div><strong>ernesto</strong><small>LOCALIZATION QA</small></div></div>
+  <nav aria-label="Workspace">
+    <button class="nav active" data-view="analyze" aria-current="page"><span class="nav-icon" aria-hidden="true">⌗</span> Segment QA</button>
+    <button class="nav" data-view="files"><span class="nav-icon" aria-hidden="true">▤</span> File QA</button>
+    <button class="nav" data-view="review"><span class="nav-icon" aria-hidden="true">✓</span> Human review</button>
+    <button class="nav" data-view="research"><span class="nav-icon" aria-hidden="true">◫</span> Research</button>
+  </nav>
+  <div class="side-bottom"><a href="/docs" target="_blank" rel="noopener">API documentation ↗</a><div class="side-note"><span class="local-dot"></span> Local workspace</div><small>MIT · Enes Çöllüoğlu</small></div>
+</aside>
+<div class="body">
+<header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumb">Segment QA</b></div><div class="top-actions"><span id="domain-label" class="domain-label" hidden></span><span id="connection" class="connection" role="status"><i></i> Not connected</span><button id="disconnect" class="button secondary compact" hidden>Disconnect</button></div></header>
+<main id="main-content">
+  <section id="connect-panel" class="connect-panel panel">
+    <div><strong>Connect to local API</strong><p>Enter the key generated in your terminal. It stays in this tab's memory.</p></div>
+    <form id="connect-form"><label class="sr-only" for="api-key">API key</label><input type="password" id="api-key" placeholder="Paste your API key" autocomplete="off" required><button class="button primary" type="submit">Connect</button></form>
+  </section>
+  <div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
+  <section data-page="analyze" class="page">
+    <header class="page-head"><div><h1>Segment QA</h1><p>Inspect a translation, examine the evidence and decide what needs human review.</p></div><button id="sample" class="button secondary">Load example</button></header>
+    <form id="segment-form" class="panel">
+      <div class="panel-heading"><h2>Translation pair</h2><div class="field compact-field"><label for="lang">Target language</label><select id="lang"><option value="tr">Turkish</option><option value="de">German</option><option value="fr">French</option><option value="es">Spanish</option><option value="it">Italian</option></select></div></div>
+      <div class="pair">
+        <div class="field source-area"><label for="source"><span class="lang-tag">EN</span> Source · English</label><textarea id="source" maxlength="5000" required placeholder="Enter English source text…"></textarea></div>
+        <div class="field target-area"><label for="target"><span class="lang-tag" id="langtag">TR</span> Translation</label><textarea id="target" maxlength="5000" required placeholder="Enter translated text…"></textarea></div>
+      </div>
+      <div class="panel-footer"><span class="subtle">No translation is changed automatically.</span><button class="button primary" type="submit">Run quality check <span aria-hidden="true">→</span></button></div>
+    </form>
+    <section id="analysis-results" class="panel results" hidden>
+      <div class="panel-heading"><h2>Analysis results</h2><span id="analysis-status" class="status-pill"></span></div>
+      <div id="analysis-summary" class="stat-grid"></div>
+      <div id="analysis-issues" class="issue-list"></div>
+      <div class="panel-footer wrap"><button class="button secondary" id="repair">Request repair proposal</button><button class="button secondary" id="export-analysis">Export JSON</button><button class="button primary" id="start-review">Create review session</button></div>
+      <div id="repair-result" class="inset" hidden></div>
+    </section>
+  </section>
+  <section data-page="files" class="page" hidden>
+    <header class="page-head"><div><h1>File QA</h1><p>Audit localization files without modifying the originals.</p></div></header>
+    <form id="file-form" class="panel">
+      <div class="panel-heading"><h2>Upload localization file</h2></div>
+      <div class="file-fields">
+        <div class="field"><label for="format">File format</label><select id="format"><option value="csv">CSV</option><option value="xliff12">XLIFF 1.2</option><option value="xliff20">XLIFF 2.0</option><option value="tmx">TMX 1.4</option><option value="json">JSON resource pair</option><option value="po">Gettext PO</option></select></div>
+        <div class="field" id="file-lang-wrap" hidden><label for="file-lang">Target language</label><select id="file-lang"><option value="tr">Turkish</option><option value="de">German</option><option value="fr">French</option><option value="es">Spanish</option><option value="it">Italian</option></select></div>
+        <div class="field file-drop"><label for="upload">Target or bilingual file</label><input type="file" id="upload" required><small>2 MiB per file · 3 MiB combined · up to 100 records</small></div>
+        <div class="field file-drop" id="source-file-wrap" hidden><label for="source-file">English source JSON</label><input type="file" id="source-file" accept=".json,application/json"></div>
+        <div class="field"><label for="glossary">Optional TBX termbase</label><input type="file" id="glossary" accept=".tbx,.xml"></div>
+      </div>
+      <div class="panel-footer wrap"><label class="checkbox"><input type="checkbox" id="create-review" checked> Create a human review session</label><button type="submit" class="button primary">Analyze file →</button></div>
+    </form>
+    <section id="file-results" class="panel results" hidden>
+      <div class="panel-heading"><h2>File report</h2><button id="export-file" class="button secondary compact">Export JSON</button></div>
+      <div id="file-summary" class="stat-grid"></div>
+      <div id="file-more" class="subtle padded"></div>
+      <div class="table-wrap"><table><thead><tr><th>Segment</th><th>Source / target</th><th>Review status</th></tr></thead><tbody id="file-rows"></tbody></table></div>
+      <div class="panel-footer"><button id="file-review" class="button primary" hidden>Open review session</button></div>
+    </section>
+  </section>
+  <section data-page="review" class="page" hidden>
+    <header class="page-head"><div><h1>Human review</h1><p>Confirm, dismiss or defer findings. Decisions are retained in the local audit history.</p></div></header>
+    <form id="review-load" class="panel inline-form"><div class="field"><label for="review-id">Review session ID</label><input id="review-id" placeholder="Paste an existing session UUID" required></div><button class="button primary" type="submit">Open session</button></form>
+    <section id="review-results" class="panel results" hidden>
+      <div class="panel-heading"><h2>Review queue</h2><button id="export-review" class="button secondary compact">Export audit</button></div>
+      <div class="stat-grid" id="review-summary"></div>
+      <div class="field padded"><label for="reviewer">Reviewer name</label><input id="reviewer" maxlength="100" placeholder="Your name"></div>
+      <p class="review-help">Select a decision for each finding. Severity is required only when confirming an error.</p>
+      <div id="review-findings" class="issue-list"></div>
+      <div class="panel-heading border-top"><h2>Decision history</h2></div><div id="history" class="issue-list"></div>
+    </section>
+  </section>
+  <section data-page="research" class="page" hidden>
+    <header class="page-head"><div><h1>Research</h1><p>Evidence, experiments and limitations of the QA engine.</p></div><button id="refresh-research" class="button secondary">Refresh results</button></header>
+    <section class="panel research-panel"><div class="panel-heading"><h2>Academic evaluation</h2></div>
+      <div id="research-data" class="padded"><p class="subtle">Connect to see the aggregate research checkpoint.</p></div>
+      
+    </section>
+  </section>
+</main>
+<footer class="footer">ERNESTO · v0.9.7-dev · Human approval required</footer>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "button"
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Welcome, {username}!"
+msgstr "Hoş geldiniz!"
+
+msgid "Save changes."
+msgstr ""
+
+#, fuzzy
+msgid "Workspace"
+msgstr "Ofis"
+
+msgid "%d file"
+msgid_plural "%d files"
+msgstr[0] "%d dosya"
+msgstr[1] "%d dosya"
+
+#~ msgid "Old label"
+#~ msgstr "Eski etiket"

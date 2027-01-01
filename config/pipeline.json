@@ -1,0 +1,22 @@
+{
+  "project": "ERNESTO",
+  "version": "0.6.0-dev",
+  "source_language": "en",
+  "domain": "software",
+  "supported_languages": [
+    "tr", "de", "fr", "es", "it"
+  ],
+  "engines": {
+    "english_residue": true,
+    "semantic": true,
+    "structural": true,
+    "terminology": true
+  },
+  "terminology": {
+    "path": "config/termbase.json"
+  },
+  "review": {
+    "human_approval_required": true,
+    "automatic_repair": false
+  }
+}

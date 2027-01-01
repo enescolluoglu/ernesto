@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+ <file original="account.txt" datatype="plaintext" source-language="en-US" target-language="tr-TR">
+  <body>
+   <trans-unit id="1"><source>Your subscription will not be renewed automatically.</source><target>Aboneliğiniz otomatik olarak yenilenmeyecektir.</target></trans-unit>
+   <trans-unit id="2"><source>Your subscription will not be renewed automatically.</source><target>Aboneliğiniz otomatik olarak yenilenecektir.</target></trans-unit>
+   <trans-unit id="3"><source>Save changes.</source></trans-unit>
+   <group id="fixed" translate="no"><trans-unit id="4"><source>ERNESTO</source><target>ERNESTO</target></trans-unit></group>
+  </body>
+ </file>
+ <file original="welcome.txt" datatype="plaintext" source-language="en" target-language="fr-FR">
+  <body>
+   <trans-unit id="1"><source>Welcome, <x id="u" equiv-text="{username}"/>!</source><target>Bienvenue !</target></trans-unit>
+  </body>
+ </file>
+</xliff>

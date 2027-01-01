@@ -1,0 +1,20 @@
+# ERNESTO direct dependencies
+# Versions verified in the development environment.
+# See requirements-lock.txt for the full environment.
+
+# API and application server
+fastapi==0.170.8
+pydantic==2.14.4
+starlette==1.11.2
+uvicorn==0.58.0
+python-multipart==0.0.37
+
+# Neural quality assessment and research
+sentence-transformers==6.3.0
+huggingface-hub==2.9.0
+
+# Secure XML processing
+defusedxml==0.7.1
+
+# Integration testing and diagnostics
+httpx==0.29.0

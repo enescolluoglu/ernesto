@@ -1,0 +1,69 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+
+# ERNESTO privacy and release exclusions
+
+# Local review and runtime data
+.ernesto/
+reviews/
+exports/
+/audit_*/
+
+# Backup and temporary files
+*.bak
+*.backup
+*.tmp
+*.swp
+
+# Credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Model weights and caches
+.cache/
+huggingface/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# Generated research outputs
+/research/academic_v10/
+/research/benchmark/results/
+/research/technical/
+
+# Local testing and build artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Research publication review exclusions
+/research/snapshots/
+/research/benchmark/annotations/
+/research/benchmark/datasets/
+
+# Pending data redistribution review
+/pilot.json
+/benchmark.json

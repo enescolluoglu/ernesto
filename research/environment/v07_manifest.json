@@ -1,0 +1,25 @@
+{
+  "project": "ERNESTO",
+  "version": "0.7.0-dev",
+  "recorded_at": "2026-12-31T00:08:11.769879+00:00",
+  "python": "3.14.11 (v3.14.11:28de0e370c6, Dec  8 2026, 09:29:26) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-15.6-arm64-arm-64bit-Mach-O",
+  "architecture": "arm64",
+  "dependencies": {
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.1",
+    "torch": "2.16.0",
+    "huggingface-hub": "2.9.0",
+    "numpy": "2.6.0"
+  },
+  "semantic_model": {
+    "name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "device": "cpu",
+    "similarity_threshold": 0.65,
+    "threshold_calibrated": false
+  },
+  "evaluation": {
+    "development_segments": 50,
+    "independent_validation": false
+  }
+}

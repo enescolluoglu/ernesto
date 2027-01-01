@@ -1,0 +1,50 @@
+name: ERNESTO checks
+'on':
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      HF_HUB_OFFLINE: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.14.11'
+      - name: Check dataset exclusions
+        run: python tools/ci_tests.py --check-only
+      - name: Install locked packages
+        run: |
+          python -m pip install --index-url https://pypi.org/simple --require-hashes --only-binary=:all: -r requirements-ci-linux.txt
+          python -m pip check
+      - name: Run public tests
+        run: python tools/ci_tests.py
+      - name: Run optimized public tests
+        run: python -O tools/ci_tests.py
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      HF_HUB_OFFLINE: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.14.11'
+      - name: Install QA tools
+        run: python -m pip install -r tools/requirements-ci.txt
+      - name: Check Python and locked dependencies
+        run: python -I tools/ci_quality.py

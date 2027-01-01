@@ -1,0 +1,95 @@
+{
+  "project": "ERNESTO",
+  "api_version": "0.8.4-dev",
+  "benchmark": "local_in_process",
+  "python": "3.14.11",
+  "platform": "macOS-15.6-arm64-arm-64bit-Mach-O",
+  "cold_start_seconds": 2.7971750409924425,
+  "repeated_dataset": true,
+  "results": [
+    {
+      "segments": 1,
+      "runs": 3,
+      "median_seconds": 0.013821166998241097,
+      "minimum_seconds": 0.013246333983261138,
+      "maximum_seconds": 0.01576300000306219,
+      "milliseconds_per_segment": 13.821166998241097,
+      "segments_per_second": 72.35279047907181,
+      "raw_durations": [
+        0.01576300000306219,
+        0.013821166998241097,
+        0.013246333983261138
+      ]
+    },
+    {
+      "segments": 5,
+      "runs": 3,
+      "median_seconds": 0.05855675000930205,
+      "minimum_seconds": 0.05769337498350069,
+      "maximum_seconds": 0.06958216696511954,
+      "milliseconds_per_segment": 11.71135000186041,
+      "segments_per_second": 85.38725252350453,
+      "raw_durations": [
+        0.06958216696511954,
+        0.05769337498350069,
+        0.05855675000930205
+      ]
+    },
+    {
+      "segments": 10,
+      "runs": 3,
+      "median_seconds": 0.1184404999949038,
+      "minimum_seconds": 0.11501750000752509,
+      "maximum_seconds": 0.12087545800022781,
+      "milliseconds_per_segment": 11.84404999949038,
+      "segments_per_second": 84.43057907075936,
+      "raw_durations": [
+        0.12087545800022781,
+        0.11501750000752509,
+        0.1184404999949038
+      ]
+    },
+    {
+      "segments": 25,
+      "runs": 3,
+      "median_seconds": 0.3093339999904856,
+      "minimum_seconds": 0.2911458750022575,
+      "maximum_seconds": 0.31614554196130484,
+      "milliseconds_per_segment": 12.373359999619424,
+      "segments_per_second": 80.81879134129757,
+      "raw_durations": [
+        0.3093339999904856,
+        0.2911458750022575,
+        0.31614554196130484
+      ]
+    },
+    {
+      "segments": 50,
+      "runs": 3,
+      "median_seconds": 0.6422764169983566,
+      "minimum_seconds": 0.6326119169825688,
+      "maximum_seconds": 0.6645928750513121,
+      "milliseconds_per_segment": 12.845528339967132,
+      "segments_per_second": 77.84810196468406,
+      "raw_durations": [
+        0.6645928750513121,
+        0.6422764169983566,
+        0.6326119169825688
+      ]
+    },
+    {
+      "segments": 100,
+      "runs": 3,
+      "median_seconds": 1.2138665420352481,
+      "minimum_seconds": 1.1428792080259882,
+      "maximum_seconds": 1.3119957909802906,
+      "milliseconds_per_segment": 12.138665420352481,
+      "segments_per_second": 82.38137928435975,
+      "raw_durations": [
+        1.1428792080259882,
+        1.2138665420352481,
+        1.3119957909802906
+      ]
+    }
+  ]
+}

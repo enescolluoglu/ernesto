@@ -1,0 +1,8 @@
+segment_id,source,target,language
+TR-1,Your subscription will not be renewed automatically.,Aboneliğiniz otomatik olarak yenilenmeyecektir.,tr
+TR-2,Your subscription will not be renewed automatically.,Aboneliğiniz otomatik olarak yenilenecektir.,tr
+DE-1,You have 15 days remaining.,Sie haben noch 30 Tage.,de
+FR-1,"Welcome, {username}!",Bienvenue !,fr
+ES-1,Your payment was successful.,Your payment was successful.,es
+IT-1,Your account has been deleted.,Il tuo account è stato eliminato.,it
+TR-3,Save changes.,,tr

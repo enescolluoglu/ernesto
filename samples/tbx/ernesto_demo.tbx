@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tbx xmlns="urn:iso:std:iso:30042:ed-2" type="TBX-Basic" style="dca" xml:lang="en">
+ <tbxHeader><fileDesc><sourceDesc><p>ERNESTO synthetic demonstration terms</p></sourceDesc></fileDesc></tbxHeader>
+ <text><body>
+  <conceptEntry id="workspace"><langSec xml:lang="en"><termSec><term>workspace</term></termSec></langSec><langSec xml:lang="tr"><termSec><term>çalışma alanı</term></termSec></langSec></conceptEntry>
+  <conceptEntry id="password"><langSec xml:lang="en"><termSec><term>password</term></termSec></langSec><langSec xml:lang="tr"><termSec><term>parola</term></termSec><termSec><term>şifre</term></termSec></langSec></conceptEntry>
+ </body></text>
+</tbx>
