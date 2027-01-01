@@ -108,6 +108,5 @@ and local audit outputs are excluded from publication.
 Do not publish credentials, private translation data
 or sensitive exploit details in public issue reports.
 
-A private reporting channel should be established
-before public repository publication.
+Use the repository's [private security advisory form](https://github.com/enescolluoglu/ernesto/security/advisories/new) once private vulnerability reporting is enabled. Do not disclose sensitive details in public issues. Enable the private reporting feature immediately after the repository becomes public.
 

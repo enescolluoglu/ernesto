@@ -6,6 +6,9 @@
 
 Research prototype · v0.9.7-dev · Python 3.14.11 · MIT
 
+[![ERNESTO checks](https://github.com/enescolluoglu/ernesto/actions/workflows/ci.yml/badge.svg)](https://github.com/enescolluoglu/ernesto/actions/workflows/ci.yml)
+[![Secret scan](https://github.com/enescolluoglu/ernesto/actions/workflows/secrets.yml/badge.svg)](https://github.com/enescolluoglu/ernesto/actions/workflows/secrets.yml)
+
 ERNESTO helps linguists and localization engineers find potentially costly translation issues before delivery. It combines explicit language rules, structural and terminology checks, polarity heuristics and multilingual sentence embeddings. Findings include evidence; reviewers retain the final decision. Original translation inputs are preserved.
 
 ## What it supports
@@ -100,7 +103,7 @@ HF_HUB_OFFLINE=1 python ernesto_workspace.py check
 HF_HUB_OFFLINE=1 python check_files_v097.py
 ```
 
-The public suite passed 470 tests on a clean macOS environment before Stage 7. The updated public suite passed 472 tests in both normal and optimized mode on Linux, and the real-model workspace and six-format integrations passed. The full local suite passed 509 tests in both modes on macOS after Stage 7 and additionally requires the held-back fixtures (37 tests). Desktop Safari smoke checks passed; mobile and Chromium remain unverified. Do not expect a public checkout to run these four historical modules. Real-model workspace/file checks require the pinned model cache. CI workflows include public tests, Ruff, Bandit, dependency auditing and Gitleaks; hosted Actions verification remains pending. See [Project status](PROJECT_STATUS.md) and [Stage 7 verification](docs/STAGE7_VALIDATION.md).
+The public suite passed 470 tests on a clean macOS environment before Stage 7. The updated public suite passed 472 tests in both normal and optimized mode on Linux, and the real-model workspace and six-format integrations passed. The full local suite passed 509 tests in both modes on macOS after Stage 7 and additionally requires the held-back fixtures (37 tests). Desktop Safari smoke checks passed; mobile and Chromium remain unverified. Do not expect a public checkout to run these four historical modules. Real-model workspace/file checks require the pinned model cache. CI workflows include public tests, Ruff, Bandit, dependency auditing and Gitleaks; the first GitHub-hosted run on commit `fd8cf14` passed the offline tests, quality and secret-scan jobs on 1 January 2027. See [Project status](PROJECT_STATUS.md) and [Stage 7 verification](docs/STAGE7_VALIDATION.md).
 
 ## Repository guide
 
@@ -122,4 +125,4 @@ The public suite passed 470 tests on a clean macOS environment before Stage 7. T
 
 MIT © 2026 Enes Çöllüoğlu. Third-party dependencies and the external semantic model retain their respective licenses. Private corpora, raw WMT inputs, historical annotation queues, local reviews and model weights are excluded. The project is independent and is not endorsed by any referenced researchers or organizations.
 
-Developed as a language and localization engineering portfolio research project by **Enes Çöllüoğlu**, English Translation and Interpreting student.
+Developed as a language and localization engineering portfolio research project by **Enes Çöllüoğlu**, English Translation and Interpreting student, with AI-assisted development, testing and documentation.

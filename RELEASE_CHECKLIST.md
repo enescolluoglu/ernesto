@@ -1,6 +1,6 @@
 # Release candidate checklist
 
-Status: **local public candidate, not approved for publication**. Version: v0.9.7-dev.
+Status: **Owner-approved public source candidate; final visibility and tagged release to be completed**. Version: v0.9.7-dev.
 
 ## Evidence
 
@@ -10,13 +10,14 @@ Status: **local public candidate, not approved for publication**. Version: v0.9.
 
 ## Before publication
 
-- [ ] Owner confirms authorization to publish source, AI-assisted original brand mark, demonstration fixtures, documentation and aggregate research results under the stated terms.
-- [ ] Verify that private corpus files, raw external data, review sessions, credentials, caches, weights, generated audit logs and virtual environments are absent. Dataset hashes and provenance notes are metadata only.
+- [x] Owner confirmed authorization to publish source, AI-assisted original brand mark, demonstration fixtures, documentation and aggregate results on 1 January 2027. Held-back datasets remain excluded.
+- [x] Verify that private corpus files, raw external data, review sessions, credentials, caches, weights, generated audit logs and virtual environments are absent. Dataset hashes and provenance notes are metadata only.
 - [ ] Verify the exact file manifest and run secret detection and the public suite on this clean candidate. Repeat verification after edits.
-- [ ] Configure a private vulnerability reporting channel before making a public repository available.
-- [ ] Owner explicitly approves repository name, visibility and publication. Start with a private repository if desired, and verify hosted CI before making public claims about it.
+- [ ] Enable GitHub private vulnerability reporting immediately when the repository becomes public (the feature is for public repositories).
+- [x] Initial private GitHub push and hosted CI passed (commit `fd8cf14`). Owner approved public visibility on 1 January 2027.
+- [ ] Verify the documentation-only follow-up CI, then change visibility and create the v0.9.7-dev pre-release.
 - [ ] Check the actual Git index against the reviewed inventory before commit/push. Do not use the private working directory for publication.
 
 ## Known limits
 
-The four held-back historical fixtures remain excluded pending redistribution review, as do external raw MQM inputs. Sample files are small purpose-built demonstrations; independent annotation and broader data provenance review remain incomplete. The project is a local research prototype, not a hosted production service. Public CI jobs are defined but hosted GitHub execution remains pending. No perfect-accuracy or vulnerability-free claim is made.
+The four held-back historical fixtures remain excluded pending redistribution review, as do external raw MQM inputs. Sample files are small purpose-built demonstrations; independent annotation and broader data provenance review remain incomplete. The project is a local research prototype, not a hosted production service. The initial hosted GitHub CI passed on commit `fd8cf14`; later changes require a fresh run. No perfect-accuracy or vulnerability-free claim is made.

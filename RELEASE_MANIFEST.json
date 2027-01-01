@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "ERNESTO",
   "version": "0.9.7-dev",
-  "status": "public_candidate_not_published",
+  "status": "owner_approved_public_source_candidate",
   "verification_date": "2027-01-01",
   "python_version": "3.14.11",
-  "publication_approved": false,
+  "publication_approved": true,
   "manifest_excludes_itself": true,
   "verification": {
     "mac_full_standard_tests": 509,
@@ -24,8 +24,22 @@
     "stage7_gitleaks_files": 155,
     "stage7_gitleaks_findings": 0,
     "final_candidate_scan": "run on exact candidate, including manifest; result kept outside manifest",
-    "hosted_ci": "pending",
-    "independent_penetration_test": "not performed"
+    "hosted_ci": {
+      "initial_commit": "fd8cf14",
+      "offline_tests": "passed",
+      "quality": "passed",
+      "secret_scan": "passed",
+      "date": "2027-01-01",
+      "documentation_followup": "requires fresh run"
+    },
+    "independent_penetration_test": "not performed",
+    "pre_approval_candidate_scan": {
+      "files": 156,
+      "gitleaks_findings": 0,
+      "bandit_low": 12,
+      "bandit_medium": 0,
+      "bandit_high": 0
+    }
   },
   "files": [
     {
@@ -60,13 +74,13 @@
     },
     {
       "path": "PROJECT_STATUS.md",
-      "size_bytes": 1866,
-      "sha256": "ba32a6f425c5728985fe0be14d00d1823c7d51f3007ac932105b770ce83b6273"
+      "size_bytes": 2112,
+      "sha256": "d00037b75981df90ded29e71c5c30791e27887c54a9d4b92f7b8faacfe36c0bd"
     },
     {
       "path": "README.md",
-      "size_bytes": 6961,
-      "sha256": "9d80218a664299c9366963b67a11833d6712b3a096580e8e6dfe0ad7c7e64080"
+      "size_bytes": 7431,
+      "sha256": "54d20bf708241281e6716b01c421500a257a8e753680629237b1fe3554e9de5f"
     },
     {
       "path": "README_v05.md",
@@ -75,18 +89,23 @@
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "size_bytes": 1977,
-      "sha256": "83f8f6aae4f7f4e3a4f0f99417b138886f36d0fca3a818bf1cfad3e5b1ec55f5"
+      "size_bytes": 2156,
+      "sha256": "a82e599123f0a7833834da8047a2fc679a14ae4776ca7e5d1fde7769039749b1"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "size_bytes": 1900,
+      "sha256": "c9de0d2048b82086a1db39f710482e72542ff3e97bd5ea4bf87d8322912ed007"
     },
     {
       "path": "ROADMAP.md",
-      "size_bytes": 1607,
-      "sha256": "194eedc6fde0735ba6c04742abef1d57139083668a2c8fc0b2d019bb995b0dfa"
+      "size_bytes": 1584,
+      "sha256": "3b55b052a4fdcd4437419a1808936cb8ce8c556a1c7e7bb5cf5862780ac0f447"
     },
     {
       "path": "SECURITY.md",
-      "size_bytes": 3505,
-      "sha256": "a08cd381a0562148edbc57d3dfbd8e7865492c2128987ad76594273db319a84b"
+      "size_bytes": 3724,
+      "sha256": "f84c5eafb6f0bb3e52b723c8e01ac44f0e5a3166d75b7c762cf166699faeaf5a"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -175,8 +194,8 @@
     },
     {
       "path": "docs/STAGE7_VALIDATION.md",
-      "size_bytes": 2608,
-      "sha256": "9f7bd96fcdb4fca90eca99c365a46ebe273cbf3560b9c6466d6b9dc218a66d07"
+      "size_bytes": 2665,
+      "sha256": "76edd421884bd60a9c7ee697036eee5bf1a9f1f6aa39b8936fd2d8350e69c7b9"
     },
     {
       "path": "docs/TECHNICAL_CHECKPOINT_V097.md",
@@ -803,5 +822,6 @@
       "size_bytes": 14108,
       "sha256": "e590e914467f80de1e234d19bf2563d43c85fdbdf8bc1fe90c2fc6a6eb0f49c6"
     }
-  ]
+  ],
+  "publication_approval_date": "2027-01-01"
 }

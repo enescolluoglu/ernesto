@@ -9,9 +9,9 @@
 | 3. Academic research | Provisional experiments archived; independent validation pending |
 | 4. Local security and privacy | Baseline controls and local audit; no production certification |
 | 5. Release candidate | Local test and provenance checkpoint |
-| 6. CI | Workflows and platform locks locally verified; hosted execution pending |
+| 6. CI | Locally verified; initial hosted CI passed |
 | 7. Documentation and visual identity | Implemented; desktop Safari and automated checks passed |
-| 8. Release | Final provenance, exact manifest and secret scan, approved Git publication, hosted CI |
+| 8. Release | Owner approval recorded; final manifest, CI rerun, public visibility and tagged pre-release |
 | 9. Portfolio | Demo, project description, CV/LinkedIn and technical explanation |
 
 ## Future research and engineering
