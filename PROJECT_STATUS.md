@@ -29,3 +29,26 @@ on desktop Safari. Direct API authentication is retained.
 The modified candidate requires fresh automated tests,
 security scans, manifest verification and hosted CI before
 public release.
+
+## Final release verification
+
+- Full local test suite: 524/524 passed.
+- Full optimized local suite: 524/524 passed.
+- Public reproducible suite: 487/487 passed.
+- Public optimized suite: 487/487 passed.
+- Test modules: 44 total, 40 public.
+- File integration: six supported formats verified.
+- Ruff: configured checks passed.
+- Bandit: 12 low, zero medium or high findings.
+- Dependency audit: 56 packages, no known vulnerabilities.
+- Hosted CI and secret scan: passed on commit 0783fc8.
+- Owner publication approval: 1 January 2027.
+- Final documentation commit requires fresh hosted CI.
+
+The 37 local-only tests require held-back research fixtures.
+Those fixtures are excluded from public distribution.
+Passing tests does not establish perfect translation accuracy
+or absence of security vulnerabilities.
+
+ERNESTO is an MIT-licensed research pre-release.
+Independent penetration testing has not been performed.

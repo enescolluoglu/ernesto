@@ -2,10 +2,10 @@
   "schema_version": 1,
   "project": "ERNESTO",
   "version": "0.9.7-dev",
-  "status": "local_validation_passed_pending_hosted_ci",
+  "status": "owner_approved_public_source_candidate",
   "verification_date": "2027-01-01",
   "python_version": "3.14.11",
-  "publication_approved": false,
+  "publication_approved": true,
   "manifest_excludes_itself": true,
   "verification": {
     "mac_public_standard_tests": 487,
@@ -27,8 +27,14 @@
       "files": 158,
       "findings": 0
     },
-    "final_candidate_scan": "external verification required",
-    "hosted_ci": "pending fresh run for local access update",
+    "final_candidate_scan": "External exact-candidate verification required",
+    "hosted_ci": {
+      "commit": "0783fc8",
+      "offline_tests": "passed",
+      "quality": "passed",
+      "secret_scan": "passed",
+      "documentation_followup": "pending"
+    },
     "independent_penetration_test": "not performed",
     "historical_verification": {
       "mac_full_standard_tests": 509,
@@ -63,7 +69,15 @@
         "bandit_medium": 0,
         "bandit_high": 0
       }
-    }
+    },
+    "mac_full_standard_tests": 524,
+    "mac_full_optimized_tests": 524,
+    "full_test_modules": 44,
+    "public_test_modules": 40,
+    "local_only_tests": 37,
+    "linux_public_standard_tests": 487,
+    "linux_public_optimized_tests": 487,
+    "publication_approval_date": "2027-01-01"
   },
   "files": [
     {
@@ -98,13 +112,13 @@
     },
     {
       "path": "PROJECT_STATUS.md",
-      "size_bytes": 2388,
-      "sha256": "e22a534cf9fc9af7f099b0324fc71087a8fa2d959e82563aa0fff3ee3791f22c"
+      "size_bytes": 3304,
+      "sha256": "9c4431c3274ed3dbdf0a13684883a574e0b446dfd1d426b0159dc1cc9ad62388"
     },
     {
       "path": "README.md",
-      "size_bytes": 7754,
-      "sha256": "fe54d50ca12cebb1f8546072c36b812a0ef25e58a29a382923ffbfa430c47e79"
+      "size_bytes": 8670,
+      "sha256": "70b224c5ce161eb38a00b057b3609e4b9c409ba2ea71efbc0e6dbd3b24db6d5c"
     },
     {
       "path": "README_v05.md",
@@ -113,13 +127,13 @@
     },
     {
       "path": "RELEASE_CHECKLIST.md",
-      "size_bytes": 2153,
-      "sha256": "b3796ec01f4ea6329ccc991cf28f58daaef6fbbaab1f85174e4ceb1f6f0c4668"
+      "size_bytes": 3069,
+      "sha256": "70edabd99b96fe3b7c505aaaed1ff604877f7fb5bc7a02f08e14f9f32f076d49"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "size_bytes": 2230,
-      "sha256": "2da0970a04ca9c091ade9ef08744e5a286f1f2d9af39fc229d7721713f28ece2"
+      "size_bytes": 3146,
+      "sha256": "4c652c96c297f4b4781ee84b7f369c2336867fe71a6b12c440c9e8e2833d1f0e"
     },
     {
       "path": "ROADMAP.md",

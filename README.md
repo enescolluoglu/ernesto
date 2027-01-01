@@ -142,3 +142,26 @@ The public suite passed 470 tests on a clean macOS environment before Stage 7. T
 MIT © 2026 Enes Çöllüoğlu. Third-party dependencies and the external semantic model retain their respective licenses. Private corpora, raw WMT inputs, historical annotation queues, local reviews and model weights are excluded. The project is independent and is not endorsed by any referenced researchers or organizations.
 
 Developed as a language and localization engineering portfolio research project by **Enes Çöllüoğlu**, English Translation and Interpreting student, with AI-assisted development, testing and documentation.
+
+## Final release verification
+
+- Full local test suite: 524/524 passed.
+- Full optimized local suite: 524/524 passed.
+- Public reproducible suite: 487/487 passed.
+- Public optimized suite: 487/487 passed.
+- Test modules: 44 total, 40 public.
+- File integration: six supported formats verified.
+- Ruff: configured checks passed.
+- Bandit: 12 low, zero medium or high findings.
+- Dependency audit: 56 packages, no known vulnerabilities.
+- Hosted CI and secret scan: passed on commit 0783fc8.
+- Owner publication approval: 1 January 2027.
+- Final documentation commit requires fresh hosted CI.
+
+The 37 local-only tests require held-back research fixtures.
+Those fixtures are excluded from public distribution.
+Passing tests does not establish perfect translation accuracy
+or absence of security vulnerabilities.
+
+ERNESTO is an MIT-licensed research pre-release.
+Independent penetration testing has not been performed.

@@ -21,3 +21,26 @@ Status: **Owner-approved public source candidate; final visibility and tagged re
 ## Known limits
 
 The four held-back historical fixtures remain excluded pending redistribution review, as do external raw MQM inputs. Sample files are small purpose-built demonstrations; independent annotation and broader data provenance review remain incomplete. The project is a local research prototype, not a hosted production service. The initial hosted GitHub CI passed on commit `fd8cf14`; later changes require a fresh run. No perfect-accuracy or vulnerability-free claim is made.
+
+## Final release verification
+
+- Full local test suite: 524/524 passed.
+- Full optimized local suite: 524/524 passed.
+- Public reproducible suite: 487/487 passed.
+- Public optimized suite: 487/487 passed.
+- Test modules: 44 total, 40 public.
+- File integration: six supported formats verified.
+- Ruff: configured checks passed.
+- Bandit: 12 low, zero medium or high findings.
+- Dependency audit: 56 packages, no known vulnerabilities.
+- Hosted CI and secret scan: passed on commit 0783fc8.
+- Owner publication approval: 1 January 2027.
+- Final documentation commit requires fresh hosted CI.
+
+The 37 local-only tests require held-back research fixtures.
+Those fixtures are excluded from public distribution.
+Passing tests does not establish perfect translation accuracy
+or absence of security vulnerabilities.
+
+ERNESTO is an MIT-licensed research pre-release.
+Independent penetration testing has not been performed.
